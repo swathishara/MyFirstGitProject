@@ -1,16 +1,259 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Git Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swathi | Frontend Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-    <h1>Hello GitHub!</h1>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Swa<span>thi.</span></a>
 
-    <h2>My First Project</h2>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <p>I am learning Git and GitHub.</p>
+            <a href="#contact" class="nav-btn">Let's Talk</a>
+
+            <div class="menu" id="menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <div class="hello">👋 Hello, Welcome to my Portfolio</div>
+
+            <h1>Hi, I'm <span>SWATHI</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                Creative Frontend Developer passionate about
+                designing beautiful, responsive and user-friendly
+                websites with modern technologies.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn primary">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:swaashaa.r@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="image-bg">
+                <img src="https://placehold.co/450x500/edc8f8/6525a0?text=SWATHI"
+                     alt="Swathi Profile Photo">
+            </div>
+
+            <div class="floating-card">
+                <i class="fa-solid fa-code"></i>
+                <span>Frontend Developer</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-box">
+            <div class="about-icon">
+                <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+
+            <div class="about-text">
+                <h3>I'm Swathi, a Creative Developer!</h3>
+
+                <p>
+                    I am a passionate Frontend Developer who loves
+                    creating attractive and responsive websites.
+
+                    I enjoy working with HTML, CSS, JavaScript and
+                    Bootstrap to transform creative ideas into
+                    beautiful digital experiences.
+
+                    My goal is to continuously improve my skills
+                    and build amazing web applications.
+                </p>
+
+                <a href="#contact" class="btn primary">Hire Me</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+
+        <div class="section-heading">
+            <p>WHAT I KNOW</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card html">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Web Structure</p>
+                <div class="progress"><span style="width:90%"></span></div>
+                <small>90%</small>
+            </div>
+
+            <div class="skill-card css">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Creative Styling</p>
+                <div class="progress"><span style="width:85%"></span></div>
+                <small>85%</small>
+            </div>
+
+            <div class="skill-card js">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites</p>
+                <div class="progress"><span style="width:75%"></span></div>
+                <small>75%</small>
+            </div>
+
+            <div class="skill-card bootstrap">
+                <i class="fa-brands fa-bootstrap"></i>
+                <h3>Bootstrap</h3>
+                <p>Responsive Design</p>
+                <div class="progress"><span style="width:80%"></span></div>
+                <small>80%</small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card project-one">
+                <div class="project-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <h3>Portfolio Website</h3>
+                <p>A modern personal portfolio built using HTML, CSS and JavaScript.</p>
+                <a href="#" class="project-link">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="project-card project-two">
+                <div class="project-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <h3>E-Commerce UI</h3>
+                <p>A creative and responsive online shopping website interface.</p>
+                <a href="#" class="project-link">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="project-card project-three">
+                <div class="project-icon">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+                <h3>Calculator App</h3>
+                <p>A simple and interactive calculator using JavaScript.</p>
+                <a href="#" class="project-link">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Let's Work Together!</h3>
+
+                <p>
+                    Have a project or opportunity?
+                    Feel free to contact me.
+                </p>
+
+                <div class="contact-detail">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>swaashaa.r@gmail.com</span>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span> Madurai,Tamil Nadu, India</span>
+                </div>
+            </div>
+
+            <form id="contactForm">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn primary">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Swa<span>thi.</span></h3>
+        <p>Designed with 💜 by Swathi</p>
+        <p>© 2026 Swathi. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
+
+
